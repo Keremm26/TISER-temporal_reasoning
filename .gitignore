@@ -1,14 +1,34 @@
-
-# python
+# Python
 __pycache__/
-*.pyc
-.venv/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
 venv/
+env/
+ENV/
+
+# Environment variables
 .env
 
-# data
-*.json
-*.jsonl
-*.pt
-*.pth
-*.ckpt
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+evaluation_log.txt
+evaluation_results.json
+
+# macOS
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# datasets
+TISER_train.json
+TISER_test.json
