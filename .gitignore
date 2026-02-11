@@ -1,0 +1,14 @@
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# data
+*.json
+*.jsonl
+*.pt
+*.pth
+*.ckpt
