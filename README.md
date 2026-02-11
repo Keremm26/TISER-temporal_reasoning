@@ -16,10 +16,6 @@ OPENAI_API_KEY=your_key_here
 
 ## Usage
 
-Run a demo with a single example:
-```bash
-python main.py demo
-```
 
 Run evaluation on the test set:
 ```bash
